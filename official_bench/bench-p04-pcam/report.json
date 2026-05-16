@@ -1,0 +1,117 @@
+{
+  "config": {
+    "K": 16,
+    "N": 64,
+    "noise_levels": [
+      0.5,
+      0.7,
+      0.8
+    ],
+    "n_per_level": 250,
+    "n_aniso": 16,
+    "seeds": [
+      7,
+      13,
+      31,
+      97,
+      211,
+      503,
+      1009
+    ]
+  },
+  "per_seed": [
+    {
+      "seed": 7,
+      "agent_accuracy": 0.8133333333333334,
+      "baseline_accuracy": 0.752,
+      "delta": 0.06133333333333335,
+      "spread_baseline": 12.2118,
+      "spread_agent": 12.1826,
+      "spread_reduction": 1.0024,
+      "duration_s": 70.02
+    },
+    {
+      "seed": 13,
+      "agent_accuracy": 0.8973333333333333,
+      "baseline_accuracy": 0.8693333333333333,
+      "delta": 0.028000000000000025,
+      "spread_baseline": 12.1063,
+      "spread_agent": 12.0779,
+      "spread_reduction": 1.0024,
+      "duration_s": 64.02
+    },
+    {
+      "seed": 31,
+      "agent_accuracy": 0.8373333333333334,
+      "baseline_accuracy": 0.7693333333333333,
+      "delta": 0.06800000000000006,
+      "spread_baseline": 12.2617,
+      "spread_agent": 12.2603,
+      "spread_reduction": 1.0001,
+      "duration_s": 70.05
+    },
+    {
+      "seed": 97,
+      "agent_accuracy": 0.852,
+      "baseline_accuracy": 0.8293333333333334,
+      "delta": 0.022666666666666613,
+      "spread_baseline": 12.5555,
+      "spread_agent": 12.4654,
+      "spread_reduction": 1.0072,
+      "duration_s": 66.62
+    },
+    {
+      "seed": 211,
+      "agent_accuracy": 0.8906666666666667,
+      "baseline_accuracy": 0.8613333333333333,
+      "delta": 0.029333333333333433,
+      "spread_baseline": 12.4421,
+      "spread_agent": 12.4327,
+      "spread_reduction": 1.0008,
+      "duration_s": 66.84
+    },
+    {
+      "seed": 503,
+      "agent_accuracy": 0.8946666666666667,
+      "baseline_accuracy": 0.8706666666666667,
+      "delta": 0.02400000000000002,
+      "spread_baseline": 12.3034,
+      "spread_agent": 12.3046,
+      "spread_reduction": 0.9999,
+      "duration_s": 65.94
+    },
+    {
+      "seed": 1009,
+      "agent_accuracy": 0.852,
+      "baseline_accuracy": 0.82,
+      "delta": 0.03200000000000003,
+      "spread_baseline": 12.4859,
+      "spread_agent": 12.4849,
+      "spread_reduction": 1.0001,
+      "duration_s": 69.08
+    }
+  ],
+  "aggregated": {
+    "mean_delta": 0.037904761904761934,
+    "min_delta": 0.022666666666666613,
+    "mean_spread": 1.0018428571428573,
+    "min_spread": 0.9999,
+    "seeds": [
+      7,
+      13,
+      31,
+      97,
+      211,
+      503,
+      1009
+    ],
+    "n_seeds": 7
+  },
+  "score": {
+    "retrieval_pts": 33.17,
+    "anisotropy_pts": 0.01,
+    "code_quality_pts": "(manual, up to 10)",
+    "total_automated": 33.18,
+    "max_automated": 90.0
+  }
+}
