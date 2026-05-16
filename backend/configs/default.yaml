@@ -1,0 +1,16 @@
+engine:
+  memory_size: 10
+  dimension: 100
+  seed: 42
+  epsilon: 1e-6
+
+agap:
+  reliability_alpha: 2.0
+  geometry_alpha: 0.5
+  precision_min: 0.1
+  precision_max: 10.0
+
+evaluation:
+  num_samples: 50
+  corruption_strengths: [0.1, 0.2, 0.3, 0.4, 0.5]
+  corruption_types: ["gaussian", "masking", "flipping"]
